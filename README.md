@@ -82,7 +82,7 @@ That is the license bypass, and it's why the launcher was not repaired here.
 
 Only what the .exe itself contained.
 
-<img width="350" height="380" alt="image" src="https://github.com/user-attachments/assets/349e52ab-4e9d-42cc-9314-d58cdc0a4815" />
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/349e52ab-4e9d-42cc-9314-d58cdc0a4815" />
 
 
 ```
