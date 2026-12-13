@@ -1,5 +1,7 @@
 # MinecraftSP — teardown notes
 
+<img width="480" height="360" alt="hqdefault" src="https://github.com/user-attachments/assets/4cf90b42-992f-4556-8ac8-fb865a3c5ef1" />
+
 ## What the .exe is
 
 exe4j-wrapped Java launcher, PE32 i386, 695,296 bytes. Built by AnjoCaido
