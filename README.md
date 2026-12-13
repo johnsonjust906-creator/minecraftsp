@@ -1,4 +1,4 @@
-# MinecraftSP — teardown notes
+# MinecraftSP - teardown notes
 
 <img width="600" height="360" alt="image" src="https://github.com/user-attachments/assets/a3a811af-a95d-4c1c-a1c1-b043a43f1b28" />
 
