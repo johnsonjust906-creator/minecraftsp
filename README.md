@@ -1,7 +1,7 @@
 # MinecraftSP — teardown notes
 
-<img width="480" height="360" alt="hqdefault" src="https://github.com/user-attachments/assets/4cf90b42-992f-4556-8ac8-fb865a3c5ef1" />
-<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/a3a811af-a95d-4c1c-a1c1-b043a43f1b28" />
+<img width="350" height="360" alt="hqdefault" src="https://github.com/user-attachments/assets/4cf90b42-992f-4556-8ac8-fb865a3c5ef1" />
+<img width="350" height="360" alt="image" src="https://github.com/user-attachments/assets/a3a811af-a95d-4c1c-a1c1-b043a43f1b28" />
 
 ## What the .exe is
 
@@ -81,6 +81,9 @@ That is the license bypass, and it's why the launcher was not repaired here.
 ## What's here
 
 Only what the .exe itself contained.
+
+<img width="350" height="380" alt="image" src="https://github.com/user-attachments/assets/349e52ab-4e9d-42cc-9314-d58cdc0a4815" />
+
 
 ```
 exe/MinecraftSP.exe              the binary
